@@ -1,0 +1,124 @@
+#  __  __ ____  _        __  __  ____ _           _
+#  \ \/ // ___|| |_ __ _ / _|/ _|/ ___| |__   __ _| |_
+#   \  / \___ \| __/ _` | |_| |_| |   | '_ \ / _` | __|
+#   /  \  ___) | || (_| |  _|  _| |___| | | | (_| | |_
+#  /_/\_\|____/ \__\__,_|_| |_|  \____|_| |_|\__,_|\__|
+#
+# xStaffChat - پیام‌ها (فارسی). رنگ اصلی: #0097FC (در هر پیام می‌تونی &#0097FC بنویسی)
+# ساخته‌شده توسط Vyrex1 و RyzenLight
+#
+# نکته: فونت پیش‌فرض ماینکرفت حروف فارسی رو بهم نمی‌چسبونه. اگه ظاهرش خوب نبود،
+# در config.yml مقدار language رو روی "en" بذار.
+
+messages:
+
+  staffchat:
+
+    # اسم چت که در دیسکورد (%chat%) نشون داده می‌شه.
+    name: "چت استف"
+    prefix: "&#0097FC&lاستف &8&l»"
+    arguments: "%prefix% &7استفاده: &#0097FC/sc <پیام> &8| &#0097FC/sc &7حالت گفتگو را روشن/خاموش می‌کند."
+
+    # نکته: حالت گفتگو روی ولوسیتی فقط با velocity_chat_hook (کلاینت‌های قدیمی) کار می‌کند.
+    staffchat_talk_enabled: "%prefix% &7حالت گفتگو &a&lروشن &8| &7پیام‌های شما اکنون به &#0097FCچت استف &7می‌روند."
+    staffchat_talk_disabled: "%prefix% &7حالت گفتگو &c&lخاموش &8| &7پیام‌های شما اکنون به &fچت عمومی &7می‌روند."
+
+    staffchat_muted: "%prefix% &7چت استف &c&lبی‌صدا شد&7."
+    staffchat_unmuted: "%prefix% &7چت استف &a&lدوباره فعال شد&7."
+    staffchat_is_muted: "%prefix% &7چت استف در حال حاضر &c&lبی‌صدا &7است."
+
+    staffchat_toggled_on: "%prefix% &7چت استف اکنون &a&lقابل مشاهده &7است."
+    staffchat_toggled_off: "%prefix% &7چت استف اکنون &c&lمخفی &7است."
+
+    # متغیرها: %prefix% %tabname% (اسم مثل تب) %userprefix% %usersuffix% %user% %server% %message%
+    # %userprefix% و %usersuffix% به LuckPerms نیاز دارند.
+    staffchat_format: "%prefix% &8[&#0097FC%server%&8] %tabname%&r &8» &#BFE6FF%message%"
+    staffchat_console_format: "%prefix% &8[&#0097FC%server%&8] &c%user% &8» &#BFE6FF%message%"
+
+    staff_join_message_format: "%prefix% &8[&a+&8] %tabname%&r &7وارد شبکه شد."
+    staff_quit_message_format: "%prefix% &8[&c-&8] %tabname%&r &7از شبکه خارج شد."
+
+    # فقط ولوسیتی (روی Paper جابه‌جایی سرور وجود ندارد).
+    staff_switch_message_format: "%prefix% %tabname%&r &8(&7%serverbefore% &#0097FC➜ &7%server%&8)"
+
+    staff_afk_on_message_format: "%prefix% %tabname%&r &7اکنون &e&lAFK &7است."
+    staff_afk_off_message_format: "%prefix% %tabname%&r &7دیگر &a&lAFK &7نیست."
+
+    # متن رویدادها برای دیسکورد (بدون کد رنگ، با مارک‌داون دیسکورد).
+    discord:
+      discord_join_message_format: "🟢 **%user%** وارد سرور شد."
+      discord_quit_message_format: "🔴 **%user%** از سرور خارج شد."
+      discord_switch_message_format: "🟡 **%user%** از **%from%** به **%server%** رفت."
+      discord_afk_on_message_format: "💤 **%user%** اکنون AFK است."
+      discord_afk_off_message_format: "✅ **%user%** دیگر AFK نیست."
+
+    # دیسکورد -> ماینکرفت. متغیرها: %prefix% %user% (اسم در دیسکورد) %username% %message%
+    staffchat_discord_format: "%prefix% &8[&#5865F2دیسکورد&8] &f%user% &8» &#BFE6FF%message%"
+
+  adminchat:
+
+    name: "چت ادمین"
+    prefix: "&#FF4D4D&lادمین &8&l»"
+    arguments: "%prefix% &7استفاده: &#0097FC/ac <پیام> &8| &#0097FC/ac &7حالت گفتگو را روشن/خاموش می‌کند."
+
+    adminchat_talk_enabled: "%prefix% &7حالت گفتگو &a&lروشن &8| &7پیام‌های شما اکنون به &#0097FCچت ادمین &7می‌روند."
+    adminchat_talk_disabled: "%prefix% &7حالت گفتگو &c&lخاموش &8| &7پیام‌های شما اکنون به &fچت عمومی &7می‌روند."
+
+    adminchat_muted: "%prefix% &7چت ادمین &c&lبی‌صدا شد&7."
+    adminchat_unmuted: "%prefix% &7چت ادمین &a&lدوباره فعال شد&7."
+    adminchat_is_muted: "%prefix% &7چت ادمین در حال حاضر &c&lبی‌صدا &7است."
+
+    adminchat_toggled_on: "%prefix% &7چت ادمین اکنون &a&lقابل مشاهده &7است."
+    adminchat_toggled_off: "%prefix% &7چت ادمین اکنون &c&lمخفی &7است."
+
+    adminchat_format: "%prefix% &8[&#0097FC%server%&8] %tabname%&r &8» &#FFD1D1%message%"
+    adminchat_console_format: "%prefix% &8[&#0097FC%server%&8] &c%user% &8» &#FFD1D1%message%"
+    adminchat_discord_format: "%prefix% &8[&#5865F2دیسکورد&8] &f%user% &8» &#FFD1D1%message%"
+
+  donorchat:
+
+    name: "چت دونور"
+    prefix: "&#FFC400&lدونور &8&l»"
+    arguments: "%prefix% &7استفاده: &#0097FC/dc <پیام> &8| &#0097FC/dc &7حالت گفتگو را روشن/خاموش می‌کند."
+    cooldown: "%prefix% &7لطفاً کمی صبر کنید و دوباره از &#0097FCچت دونور &7استفاده کنید."
+
+    donorchat_talk_enabled: "%prefix% &7حالت گفتگو &a&lروشن &8| &7پیام‌های شما اکنون به &#0097FCچت دونور &7می‌روند."
+    donorchat_talk_disabled: "%prefix% &7حالت گفتگو &c&lخاموش &8| &7پیام‌های شما اکنون به &fچت عمومی &7می‌روند."
+
+    donorchat_muted: "%prefix% &7چت دونور &c&lبی‌صدا شد&7."
+    donorchat_unmuted: "%prefix% &7چت دونور &a&lدوباره فعال شد&7."
+    donorchat_is_muted: "%prefix% &7چت دونور در حال حاضر &c&lبی‌صدا &7است."
+
+    donorchat_toggled_on: "%prefix% &7چت دونور اکنون &a&lقابل مشاهده &7است."
+    donorchat_toggled_off: "%prefix% &7چت دونور اکنون &c&lمخفی &7است."
+
+    donorchat_format: "%prefix% &8[&#0097FC%server%&8] %tabname%&r &8» &#FFF0B3%message%"
+    donorchat_console_format: "%prefix% &8[&#0097FC%server%&8] &c%user% &8» &#FFF0B3%message%"
+    donorchat_discord_format: "%prefix% &8[&#5865F2دیسکورد&8] &f%user% &8» &#FFF0B3%message%"
+
+  stafflist:
+
+    # متغیرها: %player% %tabname% %userprefix% %usersuffix% %server% %afk% (و %online% فقط در header/footer)
+    header: "&8&m          &r &#0097FC&lاستف‌های آنلاین &8(&f%online%&8) &8&m          "
+    format: " &8• %tabname%&r &8(&#0097FC%server%&8) %afk%"
+    footer: "&8&m                                        "
+
+    nobody: "%prefix% &7هیچ استفی &#0097FCآنلاین &7نیست."
+    afk: "&e&lAFK"
+
+    # جواب دستور "!stafflist" در دیسکورد (مارک‌داون دیسکورد، بدون کد رنگ).
+    discord:
+      header: "**استف‌های آنلاین (%online%)**"
+      nobody: "هیچ استفی آنلاین نیست."
+      afk: "— AFK"
+
+  # اطلاعات پلاگین (/xstaffchat). متغیرها: %prefix% %version% %authors%
+  info: "%prefix% &#0097FCxStaffChat &fv%version% &8| &7ساخته‌شده توسط &f%authors% &8| &7/xstaffchat reload"
+
+  # خطاها و ریلود. %prefix% پیشوند چتی است که دستور به آن مربوط است.
+  deny_color_codes: "%prefix% &cاستفاده از کد رنگ مجاز نیست."
+  no_permission: "%prefix% &cشما دسترسی لازم برای این کار را ندارید."
+  console: "%prefix% &cاین دستور فقط برای بازیکنان است."
+  reloaded: "%prefix% &7xStaffChat &a&lریلود شد&7. &8(&7تغییر نام دستورها نیاز به ریستارت دارد&8)"
+  reload_failed: "%prefix% &cریلود ناموفق بود، کنسول را ببینید. تنظیمات قبلی حفظ شد."
+  module_disabled: "%prefix% &7این قابلیت در حال حاضر &c&lغیرفعال &7است."

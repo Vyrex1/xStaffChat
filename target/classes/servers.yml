@@ -1,0 +1,27 @@
+#  __  __ ____  _        __  __  ____ _           _
+#  \ \/ // ___|| |_ __ _ / _|/ _|/ ___| |__   __ _| |_
+#   \  / \___ \| __/ _` | |_| |_| |   | '_ \ / _` | __|
+#   /  \  ___) | || (_| |  _|  _| |___| | | | (_| | |_
+#  /_/\_\|____/ \__\__,_|_| |_|  \____|_| |_|\__,_|\__|
+#
+# xStaffChat - سرورها (ولوسیتی). ساخته‌شده توسط Vyrex1 و RyzenLight
+# می‌توانی استفاده از چت‌ها را روی بعضی سرورها ببندی. برای فعال شدن لیست، *_enable را true کن.
+# اسم سرورها باید دقیقاً مثل velocity.toml باشد.
+
+settings:
+
+  staffchat_enable: false
+  adminchat_enable: false
+  donorchat_enable: false
+
+  staffchat_blocked_servers:
+    - "auth"
+    - "some_server"
+
+  adminchat_blocked_servers:
+    - "auth"
+    - "some_server"
+
+  donorchat_blocked_servers:
+    - "auth"
+    - "some_server"

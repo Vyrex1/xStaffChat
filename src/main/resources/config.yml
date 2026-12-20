@@ -1,0 +1,146 @@
+#  __  __ ____  _        __  __  ____ _           _
+#  \ \/ // ___|| |_ __ _ / _|/ _|/ ___| |__   __ _| |_
+#   \  / \___ \| __/ _` | |_| |_| |   | '_ \ / _` | __|
+#   /  \  ___) | || (_| |  _|  _| |___| | | | (_| | |_
+#  /_/\_\|____/ \__\__,_|_| |_|  \____|_| |_|\__,_|\__|
+#
+# xStaffChat - فایل تنظیمات اصلی
+# ساخته‌شده توسط Vyrex1 و RyzenLight  |  پشتیبانی: Paper / Spigot / Folia و Velocity
+
+settings:
+
+  # زبان پیام‌ها: "fa" فارسی (فایل messages_fa.yml) یا "en" انگلیسی (فایل messages_en.yml)
+  # نکته: فونت پیش‌فرض ماینکرفت حروف فارسی را بهم نمی‌چسباند؛ اگر ظاهرش خوب نبود "en" بگذار.
+  language: "fa"
+
+  # اسمی که روی Paper به‌جای %server% نشان داده می‌شود (ولوسیتی اسم واقعی سرورها را نشان می‌دهد).
+  server_name: "Server"
+
+  # کنسول می‌تواند در چت استف پیام بفرستد (پیام دریافت نمی‌کند).
+  console_staffchat: true
+  console_name: "Console"
+
+  # دسترسی لازم برای /xstaffchat reload
+  reload_permission: "staffchat.reload"
+
+  # %tabname% = اسم بازیکن دقیقاً مثل تب (پیشوند LuckPerms + اسم + پسوند، با همان رنگ‌ها).
+  # true  = اگر سرور اسم تب واقعی تنظیم کرده باشد همان استفاده می‌شود (Paper).
+  # false = همیشه از پیشوند + اسم + پسوند LuckPerms ساخته می‌شود.
+  use_tab_name: true
+
+  # روشن/خاموش کردن کل هر چت
+  use_staffchat: true
+  use_adminchat: true
+  use_donorchat: true
+
+  staffchat:
+
+    # وقتی یک استف وارد / خارج می‌شود یا سرور عوض می‌کند، بقیه‌ی استف‌ها پیام می‌گیرند.
+    staff_join_message: true
+    staff_quit_message: true
+    staff_switch_message: true
+
+    # پیام برای ورود / خروج / جابه‌جایی «هر بازیکنی» (فقط استف‌ها نه).
+    staff_join_all_players: false
+    staff_quit_all_players: false
+    staff_switch_all_players: false
+
+    # استف‌هایی که پرمیشن *.silent را دارند این پیام‌ها را فعال نمی‌کنند.
+    staff_join_silent: false
+    staff_quit_silent: false
+    staff_switch_silent: false
+
+    # با حرکت کردن، حالت AFK خودکار خاموش شود (فقط Paper).
+    staff_disable_afk_on_move: true
+
+    # اگر پیام با این علامت شروع شود به چت فرستاده می‌شود (نیاز به staffchat_prefix_module).
+    staffchat_prefix: "#"
+
+    staffchat_use_permission: "staffchat.use"
+    staffchat_mute_permission: "staffchat.mute"
+    staffchat_toggle_permission: "staffchat.toggle"
+    staffchat_afk_permission: "staffchat.afk"
+    staffchat_join_silent_permission: "staffchat.join.silent"
+    staffchat_quit_silent_permission: "staffchat.quit.silent"
+    staffchat_switch_silent_permission: "staffchat.switch.silent"
+
+  adminchat:
+
+    adminchat_prefix: "%"
+
+    adminchat_use_permission: "adminchat.use"
+    adminchat_mute_permission: "adminchat.mute"
+    adminchat_toggle_permission: "adminchat.toggle"
+
+  donorchat:
+
+    donorchat_prefix: "$"
+
+    # فاصله‌ی بین پیام‌ها به ثانیه، 0 = بدون محدودیت
+    cooldown: 30
+
+    donorchat_use_permission: "donorchat.use"
+    donorchat_mute_permission: "donorchat.mute"
+    donorchat_toggle_permission: "donorchat.toggle"
+    donorchat_cooldown_bypass_permission: "donorchat.bypass"
+
+  stafflist:
+
+    stafflist_permission: "stafflist.use"
+    # بازیکنانی که این پرمیشن را دارند در لیست نمایش داده می‌شوند.
+    stafflist_show_permission: "stafflist.show"
+    stafflist_bypass_permission: "stafflist.bypass"
+
+    # بازیکنانی که پرمیشن bypass دارند در لیست نشان داده نمی‌شوند.
+    bypass_enabled: false
+
+    # مرتب‌سازی با وزن گروه LuckPerms: /lp group <group> setweight <weight>  (وزن بیشتر بالاتر)
+    sorting: true
+
+    # مرتب‌سازی بر اساس لیست گروه‌های پایین (روی sorting اولویت دارد).
+    sorting-by-list:
+      enabled: false
+      list:
+        - "owner"
+        - "admin"
+        - "moderator"
+        - "helper"
+        - "default"
+
+  # بازیکنان نمی‌توانند در پیام‌ها کد رنگ (&c ،&#RRGGBB و ...) بفرستند.
+  prevent_color_codes: false
+
+modules:
+
+  staffchat_switch_module: true
+  staffchat_afk_module: true
+  staffchat_talk_module: true
+  staffchat_mute_module: true
+  staffchat_toggle_module: true
+  staffchat_prefix_module: true
+  # ماژول‌های *_discord_module هم ارسال به دیسکورد و هم دریافت از دیسکورد را کنترل می‌کنند.
+  staffchat_discord_module: true
+  staffchat_discord_join_leave_module: true
+  staffchat_discord_switch_module: true
+  staffchat_discord_afk_module: true
+
+  adminchat_talk_module: true
+  adminchat_mute_module: true
+  adminchat_toggle_module: true
+  adminchat_prefix_module: true
+  adminchat_discord_module: true
+
+  donorchat_talk_module: true
+  donorchat_mute_module: true
+  donorchat_toggle_module: true
+  donorchat_prefix_module: true
+  donorchat_discord_module: true
+
+  stafflist_module: true
+
+  # فقط ولوسیتی: پروکسی چت عادی را برای حالت گفتگو و پیشوندهای # % $ بگیرد.
+  # هشدار: کلاینت‌های 1.19.1 به بالا چت امضاشده دارند و پروکسی نمی‌تواند آن را لغو کند.
+  # مگر اینکه همه‌ی بازیکن‌ها کلاینت قدیمی دارند، خاموش بماند و از دستورها استفاده کن.
+  velocity_chat_hook: false
+
+# موفق باشید - xStaffChat

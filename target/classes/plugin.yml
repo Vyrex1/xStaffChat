@@ -1,0 +1,9 @@
+name: xStaffChat
+version: '1.0.0'
+main: it.vyrex.xstaffchat.paper.XStaffChatPaper
+api-version: '1.20'
+authors: [Vyrex1, RyzenLight]
+description: Professional StaffChat, AdminChat and DonorChat with Discord webhooks.
+folia-supported: true
+softdepend:
+  - LuckPerms

@@ -1,0 +1,121 @@
+#  __  __ ____  _        __  __  ____ _           _
+#  \ \/ // ___|| |_ __ _ / _|/ _|/ ___| |__   __ _| |_
+#   \  / \___ \| __/ _` | |_| |_| |   | '_ \ / _` | __|
+#   /  \  ___) | || (_| |  _|  _| |___| | | | (_| | |_
+#  /_/\_\|____/ \__\__,_|_| |_|  \____|_| |_|\__,_|\__|
+#
+# xStaffChat - Messages. Main color: #0097FC  (use &#0097FC anywhere).
+# Made by Vyrex1 & RyzenLight
+
+messages:
+
+  staffchat:
+
+    # Chat name shown in Discord (%chat%).
+    name: "StaffChat"
+    prefix: "&#0097FC&lSTAFF &8&l»"
+    arguments: "%prefix% &7Usage: &#0097FC/sc <message> &8| &#0097FC/sc &7toggles talk mode."
+
+    # NOTE: talk mode on Velocity needs velocity_chat_hook (old clients only).
+    staffchat_talk_enabled: "%prefix% &7Talk mode &a&lON &8| &7your messages now go to &#0097FCStaffChat&7."
+    staffchat_talk_disabled: "%prefix% &7Talk mode &c&lOFF &8| &7your messages now go to the &fpublic chat&7."
+
+    staffchat_muted: "%prefix% &7StaffChat has been &c&lmuted&7."
+    staffchat_unmuted: "%prefix% &7StaffChat has been &a&lunmuted&7."
+    staffchat_is_muted: "%prefix% &7StaffChat is currently &c&lmuted&7."
+
+    staffchat_toggled_on: "%prefix% &7StaffChat is now &a&lvisible&7."
+    staffchat_toggled_off: "%prefix% &7StaffChat is now &c&linvisible&7."
+
+    # Placeholders: %prefix% %tabname% (name like in the tab list) %userprefix% %usersuffix% %user% %server% %message%
+    # %userprefix% / %usersuffix% need LuckPerms.
+    staffchat_format: "%prefix% &8[&#0097FC%server%&8] %tabname%&r &8» &#BFE6FF%message%"
+    staffchat_console_format: "%prefix% &8[&#0097FC%server%&8] &c%user% &8» &#BFE6FF%message%"
+
+    staff_join_message_format: "%prefix% &8[&a+&8] %tabname%&r &7joined the network."
+    staff_quit_message_format: "%prefix% &8[&c-&8] %tabname%&r &7left the network."
+
+    # Velocity only (Paper has no server switching).
+    staff_switch_message_format: "%prefix% %tabname%&r &8(&7%serverbefore% &#0097FC➜ &7%server%&8)"
+
+    staff_afk_on_message_format: "%prefix% %tabname%&r &7is now &e&lAFK&7."
+    staff_afk_off_message_format: "%prefix% %tabname%&r &7is no longer &a&lAFK&7."
+
+    # Discord -> Minecraft. Placeholders: %prefix% %user% (Discord display name) %username% %message%
+    staffchat_discord_format: "%prefix% &8[&#5865F2Discord&8] &f%user% &8» &#BFE6FF%message%"
+
+    # Text sent to the Discord webhook for events (no color codes).
+    discord:
+      discord_join_message_format: "🟢 **%user%** joined the server."
+      discord_quit_message_format: "🔴 **%user%** left the server."
+      discord_switch_message_format: "🟡 **%user%** switched from **%from%** to **%server%**."
+      discord_afk_on_message_format: "💤 **%user%** is now AFK."
+      discord_afk_off_message_format: "✅ **%user%** is no longer AFK."
+
+  adminchat:
+
+    name: "AdminChat"
+    prefix: "&#FF4D4D&lADMIN &8&l»"
+    arguments: "%prefix% &7Usage: &#0097FC/ac <message> &8| &#0097FC/ac &7toggles talk mode."
+
+    adminchat_talk_enabled: "%prefix% &7Talk mode &a&lON &8| &7your messages now go to &#0097FCAdminChat&7."
+    adminchat_talk_disabled: "%prefix% &7Talk mode &c&lOFF &8| &7your messages now go to the &fpublic chat&7."
+
+    adminchat_muted: "%prefix% &7AdminChat has been &c&lmuted&7."
+    adminchat_unmuted: "%prefix% &7AdminChat has been &a&lunmuted&7."
+    adminchat_is_muted: "%prefix% &7AdminChat is currently &c&lmuted&7."
+
+    adminchat_toggled_on: "%prefix% &7AdminChat is now &a&lvisible&7."
+    adminchat_toggled_off: "%prefix% &7AdminChat is now &c&linvisible&7."
+
+    adminchat_format: "%prefix% &8[&#0097FC%server%&8] %tabname%&r &8» &#FFD1D1%message%"
+    adminchat_console_format: "%prefix% &8[&#0097FC%server%&8] &c%user% &8» &#FFD1D1%message%"
+    adminchat_discord_format: "%prefix% &8[&#5865F2Discord&8] &f%user% &8» &#FFD1D1%message%"
+
+  donorchat:
+
+    name: "DonorChat"
+    prefix: "&#FFC400&lDONOR &8&l»"
+    arguments: "%prefix% &7Usage: &#0097FC/dc <message> &8| &#0097FC/dc &7toggles talk mode."
+    cooldown: "%prefix% &7Please wait before using &#0097FCDonorChat &7again."
+
+    donorchat_talk_enabled: "%prefix% &7Talk mode &a&lON &8| &7your messages now go to &#0097FCDonorChat&7."
+    donorchat_talk_disabled: "%prefix% &7Talk mode &c&lOFF &8| &7your messages now go to the &fpublic chat&7."
+
+    donorchat_muted: "%prefix% &7DonorChat has been &c&lmuted&7."
+    donorchat_unmuted: "%prefix% &7DonorChat has been &a&lunmuted&7."
+    donorchat_is_muted: "%prefix% &7DonorChat is currently &c&lmuted&7."
+
+    donorchat_toggled_on: "%prefix% &7DonorChat is now &a&lvisible&7."
+    donorchat_toggled_off: "%prefix% &7DonorChat is now &c&linvisible&7."
+
+    donorchat_format: "%prefix% &8[&#0097FC%server%&8] %tabname%&r &8» &#FFF0B3%message%"
+    donorchat_console_format: "%prefix% &8[&#0097FC%server%&8] &c%user% &8» &#FFF0B3%message%"
+    donorchat_discord_format: "%prefix% &8[&#5865F2Discord&8] &f%user% &8» &#FFF0B3%message%"
+
+  stafflist:
+
+    # %player% %userprefix% %usersuffix% %server% %afk%   (%online% only in header/footer)
+    header: "&8&m          &r &#0097FC&lSTAFF ONLINE &8(&f%online%&8) &8&m          "
+    format: " &8• %tabname%&r &8(&#0097FC%server%&8) %afk%"
+    footer: "&8&m                                        "
+
+    nobody: "%prefix% &7There is no staff &#0097FConline&7."
+    afk: "&e&lAFK"
+
+    # Answer to "!stafflist" typed in Discord (Discord markdown, no color codes).
+    discord:
+      header: "**Staff online (%online%)**"
+      nobody: "There is no staff online."
+      afk: "— AFK"
+
+  # Plugin info (/xstaffchat). Placeholders: %prefix% %version% %authors%
+  info: "%prefix% &#0097FCxStaffChat &fv%version% &8| &7by &f%authors% &8| &7/xstaffchat reload"
+
+  # Errors and reload. %prefix% = the prefix of the chat the command belongs to.
+  deny_color_codes: "%prefix% &cColor codes are not permitted."
+  no_permission: "%prefix% &cYou don't have permission to do this."
+  console: "%prefix% &cYou must be a player to use that."
+  reloaded: "%prefix% &7xStaffChat has been &a&lreloaded&7. &8(&7aliases need a restart&8)"
+  reload_failed: "%prefix% &cReload failed, check the console. Old settings were kept."
+  module_disabled: "%prefix% &7This feature is currently &c&ldisabled&7."

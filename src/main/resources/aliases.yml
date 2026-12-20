@@ -1,0 +1,30 @@
+#  __  __ ____  _        __  __  ____ _           _
+#  \ \/ // ___|| |_ __ _ / _|/ _|/ ___| |__   __ _| |_
+#   \  / \___ \| __/ _` | |_| |_| |   | '_ \ / _` | __|
+#   /  \  ___) | || (_| |  _|  _| |___| | | | (_| | |_
+#  /_/\_\|____/ \__\__,_|_| |_|  \____|_| |_|\__,_|\__|
+#
+# xStaffChat - نام دستورها. ساخته‌شده توسط Vyrex1 و RyzenLight
+# اولین اسم هر لیست دستور اصلی است و بقیه میان‌بُر (alias) هستند. تغییرات نیاز به ریستارت دارد.
+# دستور ریلود: /xstaffchat reload  (میان‌بُر: /xsc)
+
+aliases:
+
+  staffchat:
+    main: ["staffchat", "sc", "staff"]
+    toggle: ["staffchattoggle", "sctoggle", "stafftoggle"]
+    mute: ["staffchatmute", "scmute", "staffmute"]
+    afk: ["staffchatafk", "scafk", "staffafk"]
+
+  adminchat:
+    main: ["adminchat", "ac", "admin"]
+    toggle: ["adminchattoggle", "actoggle"]
+    mute: ["adminchatmute", "acmute", "adminmute"]
+
+  donorchat:
+    main: ["donorchat", "dc", "donor"]
+    toggle: ["donorchattoggle", "dctoggle"]
+    mute: ["donorchatmute", "dcmute", "donormute"]
+
+  stafflist:
+    main: ["stafflist", "slist", "staffl"]

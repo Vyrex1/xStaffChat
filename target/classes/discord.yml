@@ -1,0 +1,130 @@
+#  __  __ ____  _        __  __  ____ _           _
+#  \ \/ // ___|| |_ __ _ / _|/ _|/ ___| |__   __ _| |_
+#   \  / \___ \| __/ _` | |_| |_| |   | '_ \ / _` | __|
+#   /  \  ___) | || (_| |  _|  _| |___| | | | (_| | |_
+#  /_/\_\|____/ \__\__,_|_| |_|  \____|_| |_|\__,_|\__|
+#
+# xStaffChat - تنظیمات دیسکورد
+# ساخته‌شده توسط Vyrex1 و RyzenLight
+#
+# چت دوطرفه:
+#   دیسکورد -> ماینکرفت : بخش "discord" (یک بات دیسکورد کانال را می‌خواند).
+#   ماینکرفت -> دیسکورد : بخش "webhook". آدرس وب‌هوک اختیاری است؛
+#                         اگر "webhook.url" خالی باشد همان بات پیام‌ها را در کانال می‌فرستد.
+# توکن بات و آدرس وب‌هوک را هرگز به کسی نده.
+
+# ---------------------------------------------------------------------------
+# دیسکورد -> ماینکرفت
+# پیامی که در کانال نوشته شود داخل بازی این‌طور نشان داده می‌شود:
+#   استف » [دیسکورد] اسم » پیام
+# راه‌اندازی (۲ دقیقه):
+#  1. https://discord.com/developers/applications > New Application > Bot > Reset Token و توکن را کپی کن.
+#  2. در همان صفحه‌ی Bot گزینه‌ی "MESSAGE CONTENT INTENT" را روشن کن (لازم است، وگرنه پیام‌ها خالی می‌آیند).
+#  3. بات را به سرور اضافه کن (OAuth2 > URL Generator > scope: bot) با دسترسی‌های
+#     View Channels + Read Message History + Send Messages + Embed Links
+#     (Send Messages و Embed Links فقط وقتی لازم‌اند که از وب‌هوک استفاده نمی‌کنی).
+#  4. در دیسکورد: Settings > Advanced > Developer Mode را روشن کن، روی کانال راست‌کلیک و Copy Channel ID بزن.
+# نکته: "token" توکن «بات» است، نه آدرس وب‌هوک.
+# ---------------------------------------------------------------------------
+discord:
+
+  enabled: true
+  token: ""
+
+  # آیدی کانال‌ها. چتی که آیدی‌اش خالی باشد وصل نیست. می‌توانی همان کانال وب‌هوک را بگذاری.
+  staffchat_channel_id: ""
+  adminchat_channel_id: ""
+  donorchat_channel_id: ""
+
+  # پیام بات‌های دیگر هم نشان داده شود؟ (پیام وب‌هوک‌ها همیشه نادیده گرفته می‌شود، پس تکرار نمی‌شود.)
+  forward_bot_messages: false
+
+  # هر چند ثانیه یک بار دیسکورد چک شود (حداقل ۲).
+  poll_interval_seconds: 3
+
+  # اسم نمایشی سرور دیسکورد به‌جای نام کاربری نشان داده شود.
+  use_display_name: true
+
+  # پیام‌های طولانی‌تر در بازی کوتاه می‌شوند.
+  max_message_length: 256
+
+  # متنی که برای فایل/عکس ضمیمه‌شده نشان داده می‌شود.
+  attachment_text: "[فایل]"
+
+  # اگر این را در کانال بنویسی بات لیست استف‌های آنلاین را می‌فرستد. "" = غیرفعال
+  stafflist_command: "!stafflist"
+
+  # پیشرفته: آدرس API دیسکورد.
+  api_base: "https://discord.com/api/v10"
+
+# ---------------------------------------------------------------------------
+# ماینکرفت -> دیسکورد
+# گزینه‌ی الف (وب‌هوک): تنظیمات کانال > Integrations > Webhooks > New Webhook > Copy URL و در "url" بگذار.
+# گزینه‌ی ب (بدون وب‌هوک): همه‌ی آدرس‌ها را خالی بگذار؛ بات خودش پیام‌ها را می‌فرستد
+#   (به Send Messages + Embed Links و آیدی کانال همان چت نیاز دارد).
+#   چت ادمین و دونور فقط وقتی به دیسکورد می‌روند که آیدی کانال خودشان پر شده باشد.
+# ---------------------------------------------------------------------------
+webhook:
+
+  enabled: true
+
+  # وقتی use_player_identity خاموش است و برای پیام رویدادها استفاده می‌شود.
+  username: "xStaffChat"
+  default_avatar_url: ""
+
+  # false = وب‌هوک با اسم بالا پیام می‌فرستد و اسم + سر بازیکن بالای embed نشان داده می‌شود (پیشنهادی)
+  # true  = خود وب‌هوک با اسم و سر بازیکن پیام می‌فرستد.
+  use_player_identity: false
+  avatar_url: "https://cravatar.eu/helmavatar/%player%/128.png"
+
+  # یک وب‌هوک برای همه‌چیز (استف، ادمین، دونور و ورود/خروج/جابه‌جایی/AFK).
+  # آدرس را اینجا بگذار، یا خالی بگذار تا بات پیام‌ها را بفرستد.
+  url: ""
+
+  # اختیاری: یک چت مشخص را به کانال دیگری بفرست. خالی = از url بالا استفاده می‌شود.
+  urls:
+    staffchat: ""
+    adminchat: ""
+    donorchat: ""
+    events: ""
+
+  use_embeds: true
+
+  # رنگ‌ها به‌صورت هگز (بدون #).
+  colors:
+    staffchat: "0097FC"
+    adminchat: "FF4D4D"
+    donorchat: "FFC400"
+    join: "2ECC71"
+    quit: "E74C3C"
+    switch: "F1C40F"
+    afk: "95A5A6"
+
+  # ظاهر embed. متغیرها: %chat% %player% %server% %message%
+  # اگر title یا author را خالی ("") بگذاری نمایش داده نمی‌شود.
+  embed:
+    title: "💬 %chat%"
+    author: "%player%"
+    author_icon: true          # سر بازیکن کنار اسم
+    description: "%message%"
+    show_server_field: true    # کادر کوچک «سرور» زیر پیام
+    server_field_name: "سرور"
+    footer: "xStaffChat • by Vyrex1 & RyzenLight"
+    show_timestamp: true
+
+  # وقتی use_embeds خاموش است استفاده می‌شود.
+  plain_format: "**[%chat%] [%server%] %player%** » %message%"
+
+  # چه چیزهایی فرستاده شود.
+  send:
+    chat_messages: true
+    join_quit: true
+    server_switch: true
+    afk: true
+
+  # جلوگیری از @everyone و @here و منشن نقش در پیام بازیکن‌ها.
+  disable_mentions: true
+
+  # تعداد تلاش مجدد برای خطای 429 / 5xx / شبکه.
+  max_retries: 3
+  timeout_seconds: 10

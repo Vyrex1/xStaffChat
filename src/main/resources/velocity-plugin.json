@@ -1,0 +1,11 @@
+{
+  "id": "xstaffchat",
+  "name": "xStaffChat",
+  "version": "${project.version}",
+  "description": "Professional StaffChat, AdminChat and DonorChat with Discord webhooks.",
+  "authors": ["Vyrex1", "RyzenLight"],
+  "dependencies": [
+    { "id": "luckperms", "optional": true }
+  ],
+  "main": "it.vyrex.xstaffchat.velocity.XStaffChatVelocity"
+}
